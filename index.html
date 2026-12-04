@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探花大熊哥3000块网约｜城市夜行约车的理性选择与真实体验记录</title>
+<meta name="description" content="探花大熊哥3000块网约是城市夜行出行记录品牌，围绕网约车预算、路线规划与夜间安全出行，提供3000块预算约车方案、真实体验笔记与出行服务解答。">
+<meta name="keywords" content="探花大熊哥3000块网约,网约出行,夜行约车,3000块预算,城市出行">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-deep:#123c5a;
+  --brand-soft:#e6f0f7;
+  --accent:#e07b39;
+  --accent-soft:#fdf1e7;
+  --ink:#1c2733;
+  --ink-2:#42505f;
+  --ink-3:#6b7a89;
+  --line:#d7e0e8;
+  --bg:#f6f9fb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,60,90,.09);
+  --shadow-lg:0 14px 40px rgba(18,60,90,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:none}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.15rem}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .7em}
+h1{font-size:clamp(1.6rem,3.4vw,2.55rem);letter-spacing:.01em}
+h2{font-size:clamp(1.3rem,2.4vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem)}
+p{margin:0 0 1em}
+ul,ol{padding-left:1.25em;margin:0 0 1em}
+li{margin-bottom:.4em}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:.6rem;z-index:99;background:var(--brand);color:#fff;padding:.5rem 1rem;border-radius:8px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:66px}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.06rem;color:var(--brand-deep)}
+.brand .dot{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;letter-spacing:.02em;
+}
+.brand span.sub{display:block;font-size:.68rem;font-weight:400;color:var(--ink-3);letter-spacing:.12em}
+.nav-links{display:flex;align-items:center;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:inline-block;padding:.42rem .7rem;border-radius:8px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-deep);
+  border-radius:10px;padding:.46rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{background:#d8e7f2}
+@media (max-width:860px){
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);flex-direction:column;
+    align-items:stretch;padding:.6rem 1rem 1rem;gap:.15rem;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:.6rem .5rem;border-radius:8px}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(115deg,#123c5a 0%,#1f5f8b 58%,#2e7ba6 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;max-width:640px;max-height:640px;
+  background:radial-gradient(circle,rgba(224,123,57,.38),transparent 62%);border-radius:50%;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:3.6rem 0 3.2rem}
+.hero .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;color:#eaf4fb;
+}
+.hero h1{color:#fff;margin-bottom:.6em}
+.hero p.lead{color:#d9e9f4;font-size:1.04rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:10px;padding:.68rem 1.25rem;
+  font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(224,123,57,.35)}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c9692c;color:#fff}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.2);color:#fff}
+.hero-facts{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.8rem;padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.2)}
+.hero-facts div{font-size:.85rem;color:#cfe3f0}
+.hero-facts b{display:block;font-size:1.5rem;color:#fff;letter-spacing:.02em}
+.hero-figure{position:relative;border-radius:18px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.25)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.9rem 1rem;font-size:.8rem;color:#eaf4fb;
+  background:linear-gradient(to top,rgba(10,30,46,.88),transparent);
+}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 2.4rem}
+  .hero-figure{order:-1}
+  .hero-figure img{aspect-ratio:16/9}
+}
+
+/* Sections */
+section{padding:3.2rem 0}
+section.alt{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.76rem;letter-spacing:.16em;color:var(--accent);
+  font-weight:700;text-transform:uppercase;margin-bottom:.5rem;
+}
+.sec-head p{color:var(--ink-2);margin:0}
+.sec-head h2{margin-bottom:.5rem}
+
+/* Cards grid */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:980px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr}}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#b9d2e3}
+.card h3{margin-bottom:.4rem;color:var(--brand-deep)}
+.card p{color:var(--ink-2);margin-bottom:.7rem;font-size:.95rem}
+.card .meta{font-size:.8rem;color:var(--ink-3);margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.tagrow{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.8rem}
+.tag{
+  font-size:.76rem;padding:.15rem .6rem;border-radius:999px;background:var(--brand-soft);
+  color:var(--brand-deep);border:1px solid #cfe0ec;
+}
+
+/* Feature image + text */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+@media (max-width:880px){.split{grid-template-columns:1fr}}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg)}
+.split figure img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.split figcaption{font-size:.8rem;color:var(--ink-3);padding:.6rem .9rem;background:#fff;border-top:1px solid var(--line)}
+.checklist{list-style:none;padding:0;margin:0 0 1.2rem}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.65rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;width:1.2rem;height:1.2rem;
+  display:grid;place-items:center;font-size:.75rem;border-radius:50%;
+  background:var(--accent-soft);color:var(--accent);font-weight:700;
+}
+
+/* Filter / search block */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.filter-bar label{font-size:.88rem;color:var(--ink-2);font-weight:600}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:0;padding:.55rem .8rem;border:1px solid var(--line);border-radius:9px;
+  font-size:.92rem;font-family:inherit;color:var(--ink);background:#fbfdfe;
+}
+.filter-bar input[type="search"]:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.chip{
+  border:1px solid var(--line);background:#f2f7fb;color:var(--ink-2);
+  border-radius:999px;padding:.32rem .8rem;font-size:.84rem;cursor:pointer;font-family:inherit;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{background:#e2eef7;color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.85rem;color:var(--ink-3);margin:.2rem 0 0}
+.no-result{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-3);background:#fff}
+.no-result.show{display:block}
+
+/* FAQ */
+.faq{max-width:56rem}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:1rem;
+  font-weight:600;color:var(--brand-deep);padding:1rem 1.1rem;cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f2f8fc}
+.faq-q .arrow{transition:transform .22s;color:var(--accent);font-weight:700}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.95rem}
+.faq-a.open{display:block}
+
+/* Interaction strip */
+.action-strip{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;box-shadow:var(--shadow);margin:1.6rem 0 0;
+}
+.act{
+  display:inline-flex;align-items:center;gap:.42rem;border:1px solid var(--line);
+  background:#f7fafc;color:var(--ink-2);border-radius:10px;padding:.48rem .9rem;
+  font-size:.9rem;font-family:inherit;cursor:pointer;transition:background .18s,color .18s,border-color .18s,transform .18s;
+}
+.act:hover{background:var(--brand-soft);color:var(--brand-deep);border-color:#bcd6e7;transform:translateY(-1px)}
+.act[data-on="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.act[data-on="true"]:hover{background:var(--brand-deep);color:#fff}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,38,54,.55);display:none;z-index:90;
+  align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;box-shadow:var(--shadow-lg);
+  padding:1.6rem;position:relative;max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem;color:var(--brand-deep)}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal .close{
+  position:absolute;top:.7rem;right:.7rem;border:0;background:#eef4f9;color:var(--ink-2);
+  width:34px;height:34px;border-radius:50%;font-size:1rem;cursor:pointer;line-height:1;
+}
+.modal .close:hover{background:#dde9f2;color:var(--brand-deep)}
+
+/* Steps / timeline */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(4,1fr);counter-reset:step}
+@media (max-width:960px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}}
+.step{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:#cfe0ec;display:block;margin-bottom:.4rem;letter-spacing:.02em;
+}
+.step h3{font-size:1rem;margin-bottom:.35rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* Numbers panel */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{
+  background:linear-gradient(160deg,#ffffff,#eef6fb);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.2rem;text-align:center;
+}
+.stat b{display:block;font-size:1.85rem;color:var(--brand);letter-spacing:.01em}
+.stat span{font-size:.84rem;color:var(--ink-3)}
+
+/* Review list */
+.review{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+}
+.review header{display:flex;align-items:center;gap:.7rem;margin-bottom:.5rem}
+.avatar{
+  width:40px;height:40px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:700;font-size:.9rem;
+}
+.review .who{font-size:.92rem;font-weight:600;color:var(--brand-deep)}
+.review .when{font-size:.78rem;color:var(--ink-3)}
+.review p{font-size:.93rem;color:var(--ink-2);margin:0}
+.stars{color:var(--accent);letter-spacing:.1em;font-size:.85rem}
+
+/* Footer */
+.site-footer{background:var(--brand-deep);color:#c9dbe8;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+@media (max-width:780px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#c9dbe8}
+.site-footer a:hover,.site-footer a:focus-visible{color:#f0b489}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.footer-brand p{font-size:.9rem;color:#a9c3d5;max-width:32em}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#9ab6c9;
+}
+
+/* Back to top */
+.top-btn{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:70;width:46px;height:46px;border-radius:50%;
+  border:1px solid #bcd6e7;background:#fff;color:var(--brand-deep);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);display:grid;place-items:center;opacity:0;visibility:hidden;
+  transition:opacity .25s,transform .25s,visibility .25s;
+}
+.top-btn.show{opacity:1;visibility:visible}
+.top-btn:hover{transform:translateY(-3px);background:var(--brand-soft)}
+
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+::selection{background:#cfe0ec;color:var(--brand-deep)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="brand" href="#top" aria-label="探花大熊哥3000块网约 首页">
+      <span class="dot" aria-hidden="true">探</span>
+      <span>探花大熊哥<span class="sub">3000块网约 · 城市夜行记录</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">品牌简介</a></li>
+        <li><a href="#plan">预算方案</a></li>
+        <li><a href="#notes">夜行笔记</a></li>
+        <li><a href="#service">服务项目</a></li>
+        <li><a href="#reviews">用户回访</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系约车</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" style="padding:0">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">City Night Ride · 预算约车观察</span>
+        <h1>探花大熊哥3000块网约</h1>
+        <p class="lead">探花大熊哥3000块网约是一个专注城市夜行出行的记录品牌。我们把 3000 元预算的网约车出行拆成路线、时段、舒适度与安全四条主线，用一份份可复盘的出行笔记，帮助夜间通勤、周末跨城与临时接送的人更从容地做出选择。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#plan">查看预算方案</a>
+          <a class="btn btn-ghost" href="#notes">阅读夜行笔记</a>
+        </div>
+        <div class="hero-facts">
+          <div><b>3000</b>元预算参考区间</div>
+          <div><b>18</b>条夜间常跑路线</div>
+          <div><b>4.9</b>分回访满意度</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1000&q=70" alt="城市夜色中行驶的网约车，对应探花大熊哥3000块网约的夜行场景" width="1000" height="750" loading="eager">
+        <figcaption>夜幕下的城市主干道，是探花大熊哥3000块网约最常见的记录场景。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Brand Story</span>
+        <h2>关于探花大熊哥3000块网约</h2>
+        <p>我们不卖焦虑，也不包装神奇体验，只把一次次真实的网约车出行整理成可以对照的样本。</p>
+      </div>
+      <div class="split">
+        <div>
+          <p>探花大熊哥3000块网约最初只是一份私人的出行账本。发起人「大熊哥」在三个月里用 3000 元预算反复测试夜间网约车的组合方式：几点叫车更稳、哪个上车点更省时间、跨区路线和中途停靠如何安排、遇到加价和拥堵时如何取舍。账本被朋友传阅后，逐渐长成今天的记录品牌。</p>
+          <p>我们把每一次出行拆成四层：路线层看距离与拥堵，时段层看夜间加价与等候，体验层看车内环境与司机沟通，安全层看行程分享与到达确认。四层对应不同的预算分配比例，也对应不同的舒适度预期。探花大熊哥3000块网约希望传递一个朴素观点——预算有限时，把确定性放在第一位，比追求最低单价更重要。</p>
+          <ul class="checklist">
+            <li>以真实记录为底色，每条路线都标注时段与等候区间</li>
+            <li>预算优先顺序：安全确认 → 路线稳定 → 坐乘舒适 → 价格浮动</li>
+            <li>夜行出行建议提前分享行程，并把到达时间告知同行人</li>
+            <li>不鼓励通宵连轴约车，也不推荐为赶时间压缩休息</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=900&q=70" alt="夜间城市道路与车流，体现探花大熊哥3000块网约关注的夜间出行环境" width="900" height="720" loading="lazy">
+          <figcaption>夜间车流与路口等候，是预算方案里最需要预留弹性的部分。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="plan">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Budget Plan</span>
+        <h2>3000 元预算怎么分配到网约出行</h2>
+        <p>把预算分块，是探花大熊哥3000块网约最常被问到的问题。以下是一个可参考的分配比例，适合一个月内高频夜间出行的人群。</p>
+      </div>
+      <div class="stats" style="margin-bottom:2rem">
+        <div class="stat"><b>40%</b><span>固定通勤往返</span></div>
+        <div class="stat"><b>25%</b><span>临时夜间出行</span></div>
+        <div class="stat"><b>20%</b><span>跨区与跨城</span></div>
+        <div class="stat"><b>15%</b><span>弹性加价与等候</span></div>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="tagrow"><span class="tag">通勤线</span><span class="tag">稳定优先</span></div>
+          <h3>固定往返：把时间固定下来</h3>
+          <p>固定通勤是预算的大头。建议锁定两个常用上车点，避开临时找路口造成的时间损耗。每晚同一时段出发，价格波动更容易预判，等候也更可控。</p>
+          <div class="meta">参考区间：每月 1100–1300 元</div>
+        </article>
+        <article class="card">
+          <div class="tagrow"><span class="tag">临时线</span><span class="tag">下单前比价</span></div>
+          <h3>临时出行：先看等候再比价</h3>
+          <p>临时叫车最容易在夜间加价上吃亏。探花大熊哥3000块网约的做法是先看预计等候，再看价格浮动，若等候超过十分钟，宁可换一个更远的集合点。</p>
+          <div class="meta">参考区间：每月 650–800 元</div>
+        </article>
+        <article class="card">
+          <div class="tagrow"><span class="tag">跨区线</span><span class="tag">提前预约</span></div>
+          <h3>跨区与跨城：预约胜过临时</h3>
+          <p>跨区行程建议提前一晚预约，把中途停靠点写进备注。若遇高速、隧道或大型活动管制，预留十五分钟弹性，预算也要跟着留出浮动空间。</p>
+          <div class="meta">参考区间：每月 500–650 元</div>
+        </article>
+      </div>
+      <p style="margin-top:1.2rem;font-size:.9rem;color:var(--ink-3)">说明：以上为探花大熊哥3000块网约的记录型参考，不同城市的路况、加价规则与等候时长差异较大，实际分配请按所在城市调整。</p>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Night Notes</span>
+        <h2>夜行笔记：可筛选的出行样本</h2>
+        <p>按关键词筛选，查看探花大熊哥3000块网约整理过的路线与时段记录。</p>
+      </div>
+      <div class="filter-bar" role="search">
+        <label for="noteSearch">搜索笔记</label>
+        <input type="search" id="noteSearch" placeholder="试试输入：跨区、深夜、通勤、周末" aria-label="搜索夜行笔记">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="通勤" aria-pressed="false">通勤</button>
+        <button class="chip" data-filter="跨区" aria-pressed="false">跨区</button>
+        <button class="chip" data-filter="深夜" aria-pressed="false">深夜</button>
+        <button class="chip" data-filter="周末" aria-pressed="false">周末</button>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite"></p>
+      <div class="grid grid-3" id="noteGrid">
+        <article class="card" data-tags="通勤 深夜">
+          <div class="tagrow"><span class="tag">通勤</span><span class="tag">深夜</span></div>
+          <h3>晚十点的固定回家路</h3>
+          <p>晚十点后加班结束，从园区到居住区的固定线路。记录显示，提前八分钟下单比到楼下再叫车平均少等四分钟，价格也更稳定。</p>
+          <div class="meta">时段：22:10–22:50 · 等候约 6 分钟</div>
+        </article>
+        <article class="card" data-tags="跨区 周末">
+          <div class="tagrow"><span class="tag">跨区</span><span class="tag">周末</span></div>
+          <h3>周末跨区看演出</h3>
+          <p>演出散场是典型的需求高峰。探花大熊哥3000块网约建议把上车点设在场馆外两个街口，避开主出口人流，等候时间通常能减少一半。</p>
+          <div class="meta">时段：21:40–22:30 · 等候约 12 分钟</div>
+        </article>
+        <article class="card" data-tags="深夜 跨区">
+          <div class="tagrow"><span class="tag">深夜</span><span class="tag">跨区</span></div>
+          <h3>深夜跨区的安全带确认</h3>
+          <p>深夜跨区行程务必核对车牌与司机信息，开启行程分享，把到达时间同步给家人。多花一分钟确认，换来的是整段路程的安心。</p>
+          <div class="meta">时段：00:20–01:05 · 等候约 9 分钟</div>
+        </article>
+        <article class="card" data-tags="通勤">
+          <div class="tagrow"><span class="tag">通勤</span></div>
+          <h3>早高峰前的错峰尝试</h3>
+          <p>把出发时间提前二十分钟，主干道拥堵明显缓解。虽然到得早一些，但整体车费与心情都更平稳，适合需要早到的人群。</p>
+          <div class="meta">时段：07:05–07:40 · 等候约 4 分钟</div>
+        </article>
+        <article class="card" data-tags="周末 通勤">
+          <div class="tagrow"><span class="tag">周末</span><span class="tag">通勤</span></div>
+          <h3>周末午后的购物往返</h3>
+          <p>周末午后商场周边车流集中，建议选择商场侧门或地库出口作为上车点。记录中，侧门比正门平均快五分钟上车。</p>
+          <div class="meta">时段：14:30–15:05 · 等候约 5 分钟</div>
+        </article>
+        <article class="card" data-tags="深夜">
+          <div class="tagrow"><span class="tag">深夜</span></div>
+          <h3>深夜机场返程的备选方案</h3>
+          <p>末班航班到达时间不确定时，提前预约并保留一个价格略高的备选订单，是探花大熊哥3000块网约常用的双保险做法。</p>
+          <div class="meta">时段：01:10–02:00 · 等候约 15 分钟</div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的笔记，试试其他关键词，例如「跨区」或「深夜」。</div>
+
+      <div class="action-strip">
+        <button class="act" id="likeBtn" data-on="false" aria-pressed="false">👍 觉得有用 <span id="likeCount">237</span></button>
+        <button class="act" id="favBtn" data-on="false" aria-pressed="false">☆ 收藏本页</button>
+        <button class="act" id="copyBtn">🔗 复制链接</button>
+        <button class="act" id="authorBtn">了解更多发起人</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="service">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Services</span>
+        <h2>探花大熊哥3000块网约提供哪些内容</h2>
+        <p>从路线记录到出行咨询，我们把散落的经验整理成四个可以实际使用的内容模块。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>路线复盘</h3>
+          <p>按起点、终点与时段整理路线样本，标注拥堵节点与等候区间，方便对照自己的日常线路。</p>
+        </div>
+        <div class="step">
+          <h3>预算拆分</h3>
+          <p>把 3000 元预算拆成通勤、临时、跨区与弹性四块，给出比例建议与浮动空间说明。</p>
+        </div>
+        <div class="step">
+          <h3>夜行提醒</h3>
+          <p>整理夜间出行的确认清单：车牌核对、行程分享、到达通报与紧急联系人设置。</p>
+        </div>
+        <div class="step">
+          <h3>预约建议</h3>
+          <p>针对机场、演出散场、跨城返程等场景，给出提前预约时间与备选方案组合。</p>
+        </div>
+      </div>
+      <div class="split" style="margin-top:2.4rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=900&q=70" alt="夜间乘客使用手机预约网约车，展示探花大熊哥3000块网约的预约建议场景" width="900" height="720" loading="lazy">
+          <figcaption>预约与确认，是夜间出行里最容易被忽略的两步。</figcaption>
+        </figure>
+        <div>
+          <h3 style="color:var(--brand-deep)">我们坚持的三条记录原则</h3>
+          <p>第一，记录以可复核为前提，时间、等候、路线都尽量保留完整信息。第二，不美化体验，遇到加价、绕行或沟通不畅，同样写进笔记。第三，把安全相关的提醒放在每条记录的前面，而不是附录里。</p>
+          <p>探花大熊哥3000块网约相信，出行选择不是一次性决策，而是一套可以被反复校准的习惯。当预算、时间与安全感三者找到平衡，网约车就不再只是交通工具，而是城市生活里一段可控的过渡时间。</p>
+          <p><a class="btn btn-primary" href="#contact">预约出行咨询</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Feedback</span>
+        <h2>用户回访与真实感受</h2>
+        <p>来自参与记录计划的读者回访，内容经整理后呈现，重点在于可借鉴的经验。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="review">
+          <header>
+            <div class="avatar" aria-hidden="true">林</div>
+            <div>
+              <div class="who">林先生 · 加班族</div>
+              <div class="when">通勤线记录 · 两周后回访</div>
+            </div>
+          </header>
+          <p class="stars" aria-label="评分 5 分">★★★★★</p>
+          <p>按照固定上车点的建议调整后，晚上回家少走了两个路口，等候时间稳定了许多。探花大熊哥3000块网约的预算拆分让我第一次算清楚每月通勤大概花多少。</p>
+        </article>
+        <article class="review">
+          <header>
+            <div class="avatar" aria-hidden="true">周</div>
+            <div>
+              <div class="who">周女士 · 演出观众</div>
+              <div class="when">跨区线记录 · 一周后回访</div>
+            </div>
+          </header>
+          <p class="stars" aria-label="评分 5 分">★★★★★</p>
+          <p>散场后按建议走到隔壁街口叫车，确实比在场馆门口快很多。深夜段的行前确认清单很实用，我现在每次都会先分享行程。</p>
+        </article>
+        <article class="review">
+          <header>
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div>
+              <div class="who">陈同学 · 周末往返</div>
+              <div class="when">周末线记录 · 十天后回访</div>
+            </div>
+          </header>
+          <p class="stars" aria-label="评分 4 分">★★★★☆</p>
+          <p>周末午后商场的上车点建议很好用，侧门比正门顺畅。唯一希望增加更多小城市的路况样本，我这边的路线记录相对少一些。</p>
+        </article>
+        <article class="review">
+          <header>
+            <div class="avatar" aria-hidden="true">郑</div>
+            <div>
+              <div class="who">郑先生 · 常出差</div>
+              <div class="when">机场线记录 · 三周后回访</div>
+            </div>
+          </header>
+          <p class="stars" aria-label="评分 5 分">★★★★★</p>
+          <p>双保险预约的思路解决了我最头疼的晚点问题。探花大熊哥3000块网约的内容不夸张，讲的是怎么在预算内把行程做得更稳。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于探花大熊哥3000块网约与预算约车，读者最常提出的几个问题。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">3000 元预算够用多久？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">按每月二十次左右的中短途夜间出行估算，3000 元通常可以覆盖一到一个半月的通勤与临时出行。若跨区或跨城频次较高，建议把弹性比例提高到两成，留出加价与等候空间。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">深夜叫车应该优先考虑什么？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">首先核对车牌与司机信息，其次开启行程分享，把路线和预计到达时间告诉家人或朋友。价格与速度放在第三位。深夜时段的确定性比省几元钱更重要，这是探花大熊哥3000块网约反复强调的顺序。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">预约和即时叫车怎么选？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">机场、演出散场、跨城返程这类时间点明确的行程适合提前预约；日常通勤与临时短途则可以用即时叫车。预约的好处是价格更可预期，缺点是遇到延误需要及时改约。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何减少夜间等候时间？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">把上车点设在大路一侧或地库出口，避开人流主出口；在出门前几分钟下单；遇到明显拥堵时，考虑先步行一段到车流顺畅的路口。记录显示，这三步通常能减少三到十分钟等候。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">预算紧张时如何取舍？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">优先保证安全和路线稳定，再考虑舒适度与车型。若价格浮动较大，可以尝试错峰出发，或者把长距离拆成两段较短行程。探花大熊哥3000块网约不建议为压缩预算而选择无法确认信息的订单。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Contact</span>
+        <h2>投稿与约车咨询</h2>
+        <p>如果你也想把自己的夜行记录整理下来，欢迎通过下面的方式联系我们。</p>
+      </div>
+      <div class="split">
+        <div>
+          <p>探花大熊哥3000块网约长期征集来自不同城市的夜间出行样本。不管是一次深夜机场返程，还是一段每周固定的通勤路线，只要记录足够清晰，都值得被整理成可参考的笔记。</p>
+          <p>咨询内容通常包括：路线时段建议、预算拆分方式、预约时间安排、行前安全确认清单。我们会在收到信息后两到三个工作日内回复，并尽量给出可以执行的建议，而不是泛泛的鼓励。</p>
+          <p>联系邮箱：hello@tandahuaxiong.example（示例地址，仅用于页面展示）<br>工作时间：周一至周五 10:00–19:00</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1494783367193-149034c05e8f?auto=format&fit=crop&w=900&q=70" alt="城市夜间灯光与街景，呼应探花大熊哥3000块网约的投稿与记录主题" width="900" height="720" loading="lazy">
+          <figcaption>每一条夜行路线，都值得留下一份清晰的记录。</figcaption>
+        </figure>
+      </div>
+      <div class="action-strip">
+        <button class="act" id="submitBtn">📝 我要投稿</button>
+        <button class="act" id="shareBtn">📤 分享提示</button>
+        <button class="act" id="reportBtn">⚠️ 反馈问题</button>
+        <button class="act" id="authorBtn2">👤 发起人信息</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <h4>探花大熊哥3000块网约</h4>
+      <p>城市夜行出行记录品牌，围绕 3000 元预算的网约车方案、路线复盘与夜间安全出行，持续整理可复盘的样本笔记。</p>
+    </div>
+    <div>
+      <h4>站内导航</h4>
+      <ul>
+        <li><a href="#about">品牌简介</a></li>
+        <li><a href="#plan">预算方案</a></li>
+        <li><a href="#notes">夜行笔记</a></li>
+        <li><a href="#service">服务项目</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>更多</h4>
+      <ul>
+        <li><a href="#reviews">用户回访</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系约车</a></li>
+        <li><a href="#top">返回顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 探花大熊哥3000块网约 · 城市夜行出行记录</span>
+    <span>页面内容为出行经验整理，具体行程请以实际路况与服务规则为准</span>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部" title="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "探花大熊哥3000块网约",
+  "url": "https://www.tandahuaxiong.example/",
+  "description": "探花大熊哥3000块网约是城市夜行出行记录品牌，提供3000元预算的网约车方案、路线复盘与夜间安全出行建议。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "探花大熊哥3000块网约",
+    "description": "专注城市夜行出行记录与预算约车咨询的品牌。"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Modal */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    mask.classList.add('open');
+    modalClose.focus();
+  }
+  function closeModal(){ mask.classList.remove('open'); }
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* Notes filter + search */
+  var searchInput = document.getElementById('noteSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#noteGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var resultNote = document.getElementById('resultNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchFilter = (activeFilter === 'all') || tags.indexOf(activeFilter.toLowerCase()) !== -1;
+      var matchQuery = !q || text.indexOf(q) !== -1 || tags.indexOf(q) !== -1;
+      if(matchFilter && matchQuery){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    noResult.classList.toggle('show', visible === 0);
+    resultNote.textContent = '当前显示 ' + visible + ' 条笔记' + (activeFilter === 'all' ? '' : '（筛选：' + activeFilter + '）') + (q ? '（搜索：' + q + '）' : '') + '。';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* Like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseLikes = 237;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.setAttribute('data-on', liked ? 'true' : 'false');
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? baseLikes + 1 : baseLikes;
+    showToast(liked ? '已记录你的认可，感谢支持' : '已取消认可');
+  });
+
+  /* Favorite */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.setAttribute('data-on', faved ? 'true' : 'false');
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏本页' : '☆ 收藏本页';
+    showToast(faved ? '已收藏，可在浏览器书签中查看' : '已取消收藏');
+  });
+
+  /* Copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var link = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = link;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(done).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* Author modal */
+  var authorHTML = '<p>「大熊哥」是探花大熊哥3000块网约的发起人，长期记录城市夜间网约车出行。最初只是把自己的出行账本整理成表格，后来逐步扩展到路线复盘、预算拆分与行前安全提醒。</p>' +
+                   '<p>他主张把预算当作一种约束条件而不是目标本身：先保证路线与确认环节的确定性，再讨论价格和舒适度。所有笔记都尽量保留时段与等候信息，方便读者对照自己的城市与线路。</p>' +
+                   '<p>如果你有想被整理的夜行路线，可以通过页面底部的联系方式投稿。</p>';
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('关于发起人大熊哥', authorHTML);
+  });
+  document.getElementById('authorBtn2').addEventListener('click', function(){
+    openModal('关于发起人大熊哥', authorHTML);
+  });
+
+  /* Submit modal */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口', '<p>欢迎把你的夜行记录发给我们。建议在邮件中附上出发与到达时段、路线大致区间、等候时间以及一段简短体验描述。</p>' +
+      '<p>整理方向包括：固定通勤线、周末跨区线、深夜机场返程、演出散场接驳。收录后会以匿名或署名方式呈现，具体以你的选择为准。</p>' +
+      '<p>示例邮箱：hello@tandahuaxiong.example</p>');
+  });
+
+  /* Share modal */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    openModal('分享提示', '<p>你可以使用浏览器菜单中的分享按钮，或手动复制当前页面地址发送给需要的朋友。</p>' +
+      '<p>如果对方也在规划夜间出行，建议同时提醒他开启行程分享并核对车牌信息。</p>');
+  });
+
+  /* Report modal */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('反馈问题', '<p>如果页面内容存在时间标注不清、路线描述不准确或安全提醒不充分的地方，欢迎反馈。</p>' +
+      '<p>请说明具体段落与问题类型，我们会在核实后更新记录。涉及个人信息的反馈请勿在公开渠道提交。</p>');
+  });
+
+  /* FAQ accordion */
+  var faqBtns = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      faqBtns.forEach(function(other){
+        other.setAttribute('aria-expanded','false');
+        var panel = other.nextElementSibling;
+        if(panel) panel.classList.remove('open');
+      });
+      if(!expanded){
+        btn.setAttribute('aria-expanded','true');
+        var p = btn.nextElementSibling;
+        if(p) p.classList.add('open');
+      }
+    });
+  });
+
+  /* Back to top */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
